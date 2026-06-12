@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": {
+    "item": "claycache:unfired_decorated_pot"
+  },
+  "result": "minecraft:decorated_pot",
+  "experience": 0.3,
+  "cookingtime": 500
+}

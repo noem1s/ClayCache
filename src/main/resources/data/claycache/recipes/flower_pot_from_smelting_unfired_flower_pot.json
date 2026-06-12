@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": {
+    "item": "claycache:unfired_flower_pot"
+  },
+  "result": "minecraft:flower_pot",
+  "experience": 0.1,
+  "cookingtime": 500
+}

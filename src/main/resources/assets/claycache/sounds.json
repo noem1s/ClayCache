@@ -1,0 +1,10 @@
+{
+  "decorated_pot_open": {
+    "sounds": [
+      {
+        "name": "claycache:decorated_pot_open",
+        "stream": false
+      }
+    ]
+  }
+}

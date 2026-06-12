@@ -1,0 +1,52 @@
+# === Forge/Minecraft Run Environments ===
+run/
+run-data/
+run-server/
+run-client/
+logs/
+crash-reports/
+usercache.json
+usernamecache.json
+
+# === Forge Datagen Cache ===
+src/generated/resources/.cache/
+
+# === Gradle ===
+.gradle/
+build/
+
+# === IntelliJ IDEA ===
+.idea/
+out/
+*.ipr
+*.iws
+*.iml
+
+# === Eclipse & VS Code ===
+bin/
+eclipse/
+.settings/
+.metadata/
+.classpath
+.project
+*.launch
+.vscode/
+*.code-workspace
+
+# === OS Generated Files ===
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# === Files from Forge MDK ===
+forge*changelog.txt
+CREDITS.txt
+
+# === Custom Dev Scripts ===
+flatten.py
+flattened_*.txt
+filetree.txt
